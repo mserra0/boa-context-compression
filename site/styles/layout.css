@@ -97,6 +97,23 @@
   margin-top: var(--space-1);
 }
 
+/* Institution and project logos, cropped to their artwork and shown at one height. */
+.logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4) var(--space-6);
+}
+
+.logos img {
+  width: auto;
+  height: 3.5rem;
+}
+
+.masthead .column > .logos {
+  margin-top: var(--space-5);
+}
+
 .links {
   display: flex;
   flex-wrap: wrap;
