@@ -14,8 +14,15 @@
 /* Header */
 
 .masthead {
+  --corner-logo-h: 2.75rem;
   position: relative;
-  padding-top: var(--space-8);
+  padding-top: calc(var(--space-4) + var(--corner-logo-h) + var(--space-5));
+}
+
+@media (min-width: 40em) {
+  .masthead {
+    --corner-logo-h: 3.5rem;
+  }
 }
 
 .mark {
@@ -41,12 +48,50 @@
   margin-top: var(--space-5);
 }
 
-/* Venue badge, pinned to the page's top-right corner. */
-.venue {
+/* Title block: mark, title, authors, venue and links share one centre line. */
+.masthead__intro > .mark,
+.masthead__intro > .authors,
+.masthead__intro > .links {
+  justify-content: center;
+}
+
+.masthead__intro > .masthead__title,
+.masthead__intro > .affiliation {
+  text-align: center;
+}
+
+/* Partner logos, one in each top corner of the page, cropped to their artwork and shown at one height. */
+.corner-logo {
   position: absolute;
   top: var(--space-4);
+  display: block;
+  text-decoration: none;
+  transition: transform var(--duration) var(--ease);
+}
+
+.corner-logo--left {
+  left: var(--gutter);
+}
+
+.corner-logo--right {
   right: var(--gutter);
-  display: inline-flex;
+}
+
+.corner-logo:hover {
+  transform: translateY(-2px);
+}
+
+.corner-logo img {
+  display: block;
+  width: auto;
+  height: var(--corner-logo-h);
+}
+
+/* Venue badge, centred under the affiliation. */
+.venue {
+  display: flex;
+  width: fit-content;
+  margin-inline: auto;
   align-items: center;
   gap: var(--space-2);
   min-height: 2.75rem;
@@ -97,20 +142,7 @@
   margin-top: var(--space-1);
 }
 
-/* Institution and project logos, cropped to their artwork and shown at one height. */
-.logos {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-4) var(--space-6);
-}
-
-.logos img {
-  width: auto;
-  height: 3.5rem;
-}
-
-.masthead .column > .logos {
+.masthead .column > .venue {
   margin-top: var(--space-5);
 }
 
