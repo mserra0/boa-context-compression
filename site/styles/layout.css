@@ -14,6 +14,7 @@
 /* Header */
 
 .masthead {
+  position: relative;
   padding-top: var(--space-8);
 }
 
@@ -40,19 +41,16 @@
   margin-top: var(--space-5);
 }
 
-.masthead__bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-2) var(--space-4);
-}
-
+/* Venue badge, pinned to the page's top-right corner. */
 .venue {
-  display: flex;
+  position: absolute;
+  top: var(--space-4);
+  right: var(--gutter);
+  display: inline-flex;
   align-items: center;
   gap: var(--space-2);
-  padding: var(--space-1) var(--space-3) var(--space-1) var(--space-2);
+  min-height: 2.75rem;
+  padding: 0 var(--space-4) 0 var(--space-3);
   border: 1px solid var(--teacher);
   border-radius: 999px;
   background: var(--llm);
@@ -60,6 +58,19 @@
   font-size: var(--step--1);
   font-weight: 600;
   color: var(--boa-ink);
+  text-decoration: none;
+  transition: border-color var(--duration) var(--ease), box-shadow var(--duration) var(--ease), transform var(--duration) var(--ease);
+}
+
+.venue:hover {
+  border-color: var(--boa);
+  box-shadow: 0 4px 12px rgb(31 95 174 / 0.16);
+  transform: translateY(-2px);
+}
+
+.venue:active {
+  box-shadow: none;
+  transform: translateY(0);
 }
 
 .venue__logo {
