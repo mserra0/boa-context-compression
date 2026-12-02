@@ -30,6 +30,10 @@ Boa is a plug-and-play online context compressor built on a Mamba state-space mo
   <img src="figures/Method.png" alt="Boa Compressor Overview" width="100%">
 </p>
 
+## News
+
+- **2026-12** <img src="site/images/aaai-27.png" alt="AAAI-27 logo" height="18"> Boa has been accepted at **AAAI 2027**.
+
 ## Quick Start
 
 Prerequisites: Linux, an NVIDIA GPU, the CUDA toolkit (`nvcc`, needed to build `mamba-ssm` and `causal-conv1d`) and [uv](https://github.com/astral-sh/uv); details in [docs/setup.md](docs/setup.md).

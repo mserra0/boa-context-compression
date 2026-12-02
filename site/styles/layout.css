@@ -40,6 +40,25 @@
   margin-top: var(--space-5);
 }
 
+.venue {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-ui);
+  font-size: var(--step-0);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.venue__logo {
+  width: auto;
+  height: 2rem;
+}
+
+.masthead .column > .venue {
+  margin-top: var(--space-4);
+}
+
 .authors {
   display: flex;
   flex-wrap: wrap;
