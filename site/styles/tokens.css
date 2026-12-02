@@ -24,6 +24,10 @@
 :root {
   color-scheme: light;
 
+  /* Venue colours, from the AAAI-27 site palette */
+  --aaai: #003973;         /* AAAI --primary-blue, banner */
+  --aaai-dark: #001b37;    /* AAAI --dark-blue-bk */
+
   /* Method colours */
   --boa: #2a78d6;          /* plots: Boa line */
   --boa-ink: #1f5fae;      /* --boa darkened for text on paper (6.2:1) */
